@@ -1,0 +1,15 @@
+{
+  "android": {
+    "version": "1.0.0",
+    "versionCode": 1,
+    "downloadUrl": "https://github.com/Ashutoshraj25/Smart-nivesh/releases/latest/download/Smart-Nivesh-v1.0.0.apk",
+    "forceUpdate": false,
+    "releaseNotes": [
+      "Official production release v1.0.0",
+      "Mutual Fund Directory & Scheme Explorer",
+      "SIP, Lumpsum, STP, SWP & Goal Calculators",
+      "Knowledge Centre & Consultation Request",
+      "In-App version checker & update notifications"
+    ]
+  }
+}
